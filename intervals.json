@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:09:49.875975",
+  "generated_at": "2026-12-05T17:08:27.670334",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1582,6 +1582,54 @@
           "avg_cadence": 90.07284,
           "zone": 1,
           "training_load": 73.54733
+        }
+      ]
+    },
+    {
+      "activity_id": "i218602965",
+      "date": "2026-12-05",
+      "type": "Run",
+      "name": "Gale W7 \u2013 Easy 30 km (Valencia day)",
+      "interval_summary": [
+        "1x 4m3s 4:48"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1815,
+          "avg_power": 337,
+          "max_power": 515,
+          "avg_hr": 117,
+          "max_hr": 158,
+          "avg_cadence": 89.868645,
+          "zone": 1,
+          "training_load": 26.477324,
+          "decoupling": -2.3553383
+        },
+        {
+          "type": "WORK",
+          "label": "243s@380w90rpm",
+          "duration_secs": 243,
+          "avg_power": 380,
+          "max_power": 425,
+          "avg_hr": 132,
+          "max_hr": 138,
+          "avg_cadence": 90.00411,
+          "zone": 1,
+          "training_load": 5.4097958,
+          "decoupling": -7.269616
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7138,
+          "avg_power": 351,
+          "max_power": 478,
+          "avg_hr": 128,
+          "max_hr": 143,
+          "avg_cadence": 88.75104,
+          "zone": 1,
+          "training_load": 135.29916,
+          "decoupling": 1.0596056
         }
       ]
     }
