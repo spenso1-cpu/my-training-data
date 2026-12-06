@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:55:43.781102",
+  "generated_at": "2026-12-06T12:47:33.218384",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1581,6 +1581,26 @@
           "zone": 1,
           "training_load": 135.29916,
           "decoupling": 1.0596056
+        }
+      ]
+    },
+    {
+      "activity_id": "i218950043",
+      "date": "2026-12-06",
+      "type": "Run",
+      "name": "Valencia Running",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 13565,
+          "avg_power": 304,
+          "max_power": 506,
+          "avg_hr": 117,
+          "max_hr": 147,
+          "avg_cadence": 84.34221,
+          "zone": 1,
+          "training_load": 43.933456
         }
       ]
     }
