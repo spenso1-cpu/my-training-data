@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:29:07.658305",
+  "generated_at": "2026-12-07T11:56:21.848835",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1601,6 +1601,54 @@
           "avg_cadence": 84.34221,
           "zone": 1,
           "training_load": 43.933456
+        }
+      ]
+    },
+    {
+      "activity_id": "i219431638",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Gale W8 \u2013 Very easy 8 km (or off)",
+      "interval_summary": [
+        "1x 3m5s 5:53"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 354,
+          "avg_power": 277,
+          "max_power": 384,
+          "avg_hr": 110,
+          "max_hr": 121,
+          "avg_cadence": 88.90113,
+          "zone": 1,
+          "training_load": 4.0223346,
+          "decoupling": -0.36170456
+        },
+        {
+          "type": "WORK",
+          "label": "185s@393w90rpm",
+          "duration_secs": 185,
+          "avg_power": 393,
+          "max_power": 423,
+          "avg_hr": 130,
+          "max_hr": 139,
+          "avg_cadence": 89.96757,
+          "zone": 1,
+          "training_load": 4.4765434,
+          "decoupling": 5.9468226
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3198,
+          "avg_power": 349,
+          "max_power": 453,
+          "avg_hr": 119,
+          "max_hr": 137,
+          "avg_cadence": 89.19633,
+          "zone": 1,
+          "training_load": 51.17477,
+          "decoupling": 5.467949
         }
       ]
     }
