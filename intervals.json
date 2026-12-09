@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:22:46.854885",
+  "generated_at": "2026-12-09T22:37:56.863555",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1539,6 +1539,58 @@
           "zone": 2,
           "training_load": 12.125282,
           "decoupling": -1.9589685
+        }
+      ]
+    },
+    {
+      "activity_id": "i220321030",
+      "date": "2026-12-09",
+      "type": "Run",
+      "name": "Annecy long tempo",
+      "interval_summary": [
+        "1x 14m26s 4:46",
+        "1x 1h6m 3:55",
+        "1x 9m23s 5:34"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "866s@350w92rpm",
+          "duration_secs": 866,
+          "avg_power": 350,
+          "max_power": 523,
+          "avg_hr": 129,
+          "max_hr": 148,
+          "avg_cadence": 91.93484,
+          "zone": 1,
+          "training_load": 14.163757,
+          "decoupling": 0.04048294
+        },
+        {
+          "type": "WORK",
+          "label": "3998s@412w91rpm",
+          "duration_secs": 3998,
+          "avg_power": 412,
+          "max_power": 528,
+          "avg_hr": 161,
+          "max_hr": 175,
+          "avg_cadence": 90.97057,
+          "zone": 3,
+          "training_load": 100.79753,
+          "decoupling": 1.056806
+        },
+        {
+          "type": "WORK",
+          "label": "563s@319w88rpm",
+          "duration_secs": 563,
+          "avg_power": 319,
+          "max_power": 445,
+          "avg_hr": 124,
+          "max_hr": 162,
+          "avg_cadence": 88.010445,
+          "zone": 1,
+          "training_load": 6.2981634,
+          "decoupling": -22.172966
         }
       ]
     }
