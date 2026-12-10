@@ -1,79 +1,10 @@
 {
-  "generated_at": "2026-12-09T22:37:56.863555",
+  "generated_at": "2026-12-10T10:47:51.823659",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214496443",
-      "date": "2026-11-25",
-      "type": "Run",
-      "name": "Bonneville",
-      "interval_summary": [
-        "1x 16m24s 4:48"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 903,
-          "avg_power": 333,
-          "max_power": 410,
-          "avg_hr": 112,
-          "max_hr": 123,
-          "avg_cadence": 89.701035,
-          "zone": 1,
-          "training_load": 14.175022,
-          "decoupling": -2.8315089
-        },
-        {
-          "type": "WORK",
-          "label": "984s@365w90rpm",
-          "duration_secs": 984,
-          "avg_power": 365,
-          "max_power": 420,
-          "avg_hr": 126,
-          "max_hr": 131,
-          "avg_cadence": 90.17785,
-          "zone": 1,
-          "training_load": 22.759272,
-          "decoupling": 3.6793325
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2002,
-          "avg_power": 341,
-          "max_power": 514,
-          "avg_hr": 128,
-          "max_hr": 140,
-          "avg_cadence": 88.1156,
-          "zone": 1,
-          "training_load": 41.608475,
-          "decoupling": 7.0046406
-        }
-      ]
-    },
-    {
-      "activity_id": "i214435545",
-      "date": "2026-11-25",
-      "type": "VirtualRun",
-      "name": "Treadmill Running",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1881,
-          "avg_power": 340,
-          "max_power": 413,
-          "avg_hr": 129,
-          "max_hr": 139,
-          "avg_cadence": 85.12068,
-          "zone": 1,
-          "training_load": 38.17575,
-          "decoupling": 4.6496162
-        }
-      ]
-    },
     {
       "activity_id": "i214905560",
       "date": "2026-11-26",
