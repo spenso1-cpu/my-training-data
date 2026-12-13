@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:21:09.755209",
+  "generated_at": "2026-12-13T16:19:39.417328",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1365,6 +1365,27 @@
           "avg_cadence": 60.0,
           "zone": 1,
           "training_load": 0.002743764
+        }
+      ]
+    },
+    {
+      "activity_id": "i222036436",
+      "date": "2026-12-13",
+      "type": "Run",
+      "name": "Milan",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3706,
+          "avg_power": 344,
+          "max_power": 443,
+          "avg_hr": 121,
+          "max_hr": 148,
+          "avg_cadence": 90.531944,
+          "zone": 1,
+          "training_load": 56.341785,
+          "decoupling": 1.9819807
         }
       ]
     }
