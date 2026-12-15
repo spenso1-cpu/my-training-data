@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:41:13.782932",
+  "generated_at": "2026-12-15T22:08:53.495346",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1070,6 +1070,100 @@
           "zone": 1,
           "training_load": 72.600334,
           "decoupling": 7.3864856
+        }
+      ]
+    },
+    {
+      "activity_id": "i223141933",
+      "date": "2026-12-15",
+      "type": "Run",
+      "name": "Saint-Jean-de-Sixt Running",
+      "interval_summary": [
+        "1x 8m6s 5:27",
+        "1x 6m51s 6:25"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1241,
+          "avg_power": 347,
+          "max_power": 453,
+          "avg_hr": 125,
+          "max_hr": 143,
+          "avg_cadence": 89.293045,
+          "zone": 1,
+          "training_load": 23.644785,
+          "decoupling": -7.492309
+        },
+        {
+          "type": "WORK",
+          "label": "486s@396w90rpm",
+          "duration_secs": 486,
+          "avg_power": 396,
+          "max_power": 444,
+          "avg_hr": 140,
+          "max_hr": 144,
+          "avg_cadence": 90.450615,
+          "zone": 1,
+          "training_load": 12.0012245,
+          "decoupling": 2.2393782
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1987,
+          "avg_power": 361,
+          "max_power": 481,
+          "avg_hr": 128,
+          "max_hr": 143,
+          "avg_cadence": 87.35102,
+          "zone": 2,
+          "training_load": 28.48936,
+          "decoupling": 2.7564418
+        },
+        {
+          "type": "WORK",
+          "label": "411s@402w88rpm",
+          "duration_secs": 411,
+          "avg_power": 402,
+          "max_power": 458,
+          "avg_hr": 145,
+          "max_hr": 150,
+          "avg_cadence": 87.90511,
+          "zone": 1,
+          "training_load": 10.407094,
+          "decoupling": 3.0875435
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 411,
+          "max_power": 411,
+          "avg_hr": 149,
+          "max_hr": 149,
+          "avg_cadence": 88.0,
+          "zone": 1,
+          "training_load": 0.027120339
+        }
+      ]
+    },
+    {
+      "activity_id": "i222937657",
+      "date": "2026-12-15",
+      "type": "VirtualRun",
+      "name": "Treadmill Running",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1959,
+          "avg_power": 333,
+          "max_power": 389,
+          "avg_hr": 121,
+          "max_hr": 134,
+          "avg_cadence": 86.12103,
+          "zone": 1,
+          "training_load": 32.81712,
+          "decoupling": 7.271447
         }
       ]
     }
