@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:12:36.264707",
+  "generated_at": "2026-12-17T14:19:59.029442",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1112,6 +1112,79 @@
           "zone": 1,
           "training_load": 12.145841,
           "decoupling": -4.681321
+        }
+      ]
+    },
+    {
+      "activity_id": "i223973944",
+      "date": "2026-12-17",
+      "type": "Run",
+      "name": "Saint-Jean-de-Sixt Running",
+      "interval_summary": [
+        "1x 10m56s 5:49",
+        "1x 7m51s 6:51"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1287,
+          "avg_power": 351,
+          "max_power": 451,
+          "avg_hr": 125,
+          "max_hr": 146,
+          "avg_cadence": 89.116165,
+          "zone": 1,
+          "training_load": 25.081633,
+          "decoupling": -12.518708
+        },
+        {
+          "type": "WORK",
+          "label": "656s@382w90rpm",
+          "duration_secs": 656,
+          "avg_power": 382,
+          "max_power": 429,
+          "avg_hr": 136,
+          "max_hr": 149,
+          "avg_cadence": 89.52896,
+          "zone": 1,
+          "training_load": 15.153059,
+          "decoupling": 2.4423969
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1770,
+          "avg_power": 344,
+          "max_power": 452,
+          "avg_hr": 127,
+          "max_hr": 148,
+          "avg_cadence": 87.3173,
+          "zone": 2,
+          "training_load": 30.162762,
+          "decoupling": -0.44046575
+        },
+        {
+          "type": "WORK",
+          "label": "471s@380w86rpm",
+          "duration_secs": 471,
+          "avg_power": 380,
+          "max_power": 437,
+          "avg_hr": 143,
+          "max_hr": 156,
+          "avg_cadence": 86.33546,
+          "zone": 1,
+          "training_load": 10.6536455,
+          "decoupling": 4.133268
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 397,
+          "max_power": 397,
+          "avg_hr": 152,
+          "max_hr": 152,
+          "avg_cadence": 87.0,
+          "zone": 1,
+          "training_load": 0.026600057
         }
       ]
     }
