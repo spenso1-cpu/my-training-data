@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T19:07:14.446500",
+    "last_updated": "2026-12-18T22:43:55.804713",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -250,8 +250,8 @@
       "hrv": 107.0,
       "sleep_quality": 4,
       "sleep_hours": 4.02,
-      "sleep_formatted": "4h1m",
-      "sleep_score": 49.0,
+      "sleep_formatted": "4h",
+      "sleep_score": 56.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -268,7 +268,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 19785,
+      "steps": 21394,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -276,7 +276,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 70.0
     }
   },
   "derived_metrics": {
@@ -645,7 +645,7 @@
     "p_max": 1077,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 61.0,
-    "calculation_timestamp": "2026-12-18T19:07:14.445690",
+    "calculation_timestamp": "2026-12-18T22:43:55.804101",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2731,9 +2731,9 @@
       "hrv_rmssd": 107.0,
       "hrv_sdnn": null,
       "sleep_hours": 4.02,
-      "sleep_formatted": "4h1m",
+      "sleep_formatted": "4h",
       "sleep_quality": 4,
-      "sleep_score": 49.0,
+      "sleep_score": 56.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": 61.0,
@@ -2753,7 +2753,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 19785,
+      "steps": 21394,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2761,7 +2761,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 70.0
     }
   ],
   "planned_workouts": [
