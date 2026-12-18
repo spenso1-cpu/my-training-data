@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:32:55.139450",
+  "generated_at": "2026-12-18T14:23:03.561011",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1105,6 +1105,54 @@
           "avg_cadence": 87.0,
           "zone": 1,
           "training_load": 0.026600057
+        }
+      ]
+    },
+    {
+      "activity_id": "i224380277",
+      "date": "2026-12-18",
+      "type": "Run",
+      "name": "El Qahera El Gididaa Running",
+      "interval_summary": [
+        "1x 3m30s 4:37"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2900,
+          "avg_power": 361,
+          "max_power": 435,
+          "avg_hr": 143,
+          "max_hr": 160,
+          "avg_cadence": 88.00727,
+          "zone": 1,
+          "training_load": 60.255802,
+          "decoupling": 5.2285438
+        },
+        {
+          "type": "WORK",
+          "label": "210s@381w89rpm",
+          "duration_secs": 210,
+          "avg_power": 381,
+          "max_power": 428,
+          "avg_hr": 147,
+          "max_hr": 154,
+          "avg_cadence": 88.50952,
+          "zone": 1,
+          "training_load": 4.725,
+          "decoupling": -1.6631052
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 347,
+          "avg_power": 356,
+          "max_power": 412,
+          "avg_hr": 148,
+          "max_hr": 154,
+          "avg_cadence": 86.789314,
+          "zone": 1,
+          "training_load": 6.7988057,
+          "decoupling": -5.9203525
         }
       ]
     }
