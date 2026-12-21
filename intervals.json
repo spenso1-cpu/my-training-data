@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:30:45.554122",
+  "generated_at": "2026-12-21T21:50:29.309189",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1216,6 +1216,27 @@
           "zone": 1,
           "training_load": 28.363636,
           "decoupling": -1.5641137
+        }
+      ]
+    },
+    {
+      "activity_id": "i225880848",
+      "date": "2026-12-21",
+      "type": "Run",
+      "name": "Th\u00f4nes Running",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2079,
+          "avg_power": 322,
+          "max_power": 437,
+          "avg_hr": 132,
+          "max_hr": 154,
+          "avg_cadence": 87.17046,
+          "zone": 1,
+          "training_load": 31.283548,
+          "decoupling": -8.958836
         }
       ]
     }
