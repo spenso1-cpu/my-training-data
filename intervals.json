@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:48:29.090905",
+  "generated_at": "2026-12-22T17:19:40.867898",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1189,6 +1189,48 @@
           "zone": 1,
           "training_load": 31.283548,
           "decoupling": -8.958836
+        }
+      ]
+    },
+    {
+      "activity_id": "i226297265",
+      "date": "2026-12-22",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 244,
+          "avg_power": 111,
+          "max_power": 169,
+          "avg_hr": 97,
+          "max_hr": 102,
+          "avg_cadence": 84.37705,
+          "zone": 1,
+          "training_load": 1.2612243,
+          "decoupling": 2.6619792
+        }
+      ]
+    },
+    {
+      "activity_id": "i226288622",
+      "date": "2026-12-22",
+      "type": "Run",
+      "name": "Le Grand-Bornand Running",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4031,
+          "avg_power": 344,
+          "max_power": 435,
+          "avg_hr": 124,
+          "max_hr": 147,
+          "avg_cadence": 87.691765,
+          "zone": 1,
+          "training_load": 68.89144,
+          "decoupling": -1.9644977
         }
       ]
     }
