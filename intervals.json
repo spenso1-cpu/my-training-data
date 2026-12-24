@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:51:59.603474",
+  "generated_at": "2026-12-24T15:16:00.425525",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -934,6 +934,58 @@
           "zone": 1,
           "training_load": 68.89144,
           "decoupling": -1.9644977
+        }
+      ]
+    },
+    {
+      "activity_id": "i227214412",
+      "date": "2026-12-24",
+      "type": "Run",
+      "name": "Geneva Running",
+      "interval_summary": [
+        "1x 37m59s 4:48",
+        "1x 25m19s 4:02",
+        "1x 2m54s 5:03"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "2279s@363w91rpm",
+          "duration_secs": 2279,
+          "avg_power": 363,
+          "max_power": 442,
+          "avg_hr": 133,
+          "max_hr": 152,
+          "avg_cadence": 91.00905,
+          "zone": 1,
+          "training_load": 38.22449,
+          "decoupling": 6.4075594
+        },
+        {
+          "type": "WORK",
+          "label": "1519s@402w90rpm",
+          "duration_secs": 1519,
+          "avg_power": 402,
+          "max_power": 469,
+          "avg_hr": 153,
+          "max_hr": 167,
+          "avg_cadence": 90.06671,
+          "zone": 3,
+          "training_load": 37.927147,
+          "decoupling": 3.1252434
+        },
+        {
+          "type": "WORK",
+          "label": "174s@332w89rpm",
+          "duration_secs": 174,
+          "avg_power": 332,
+          "max_power": 430,
+          "avg_hr": 131,
+          "max_hr": 156,
+          "avg_cadence": 88.56489,
+          "zone": 1,
+          "training_load": 1.9647596,
+          "decoupling": -3.9532278
         }
       ]
     }
