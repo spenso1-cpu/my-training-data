@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:14:29.555071",
+  "generated_at": "2026-12-25T14:47:37.938012",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -944,6 +944,27 @@
           "zone": 1,
           "training_load": 1.9647596,
           "decoupling": -3.9532278
+        }
+      ]
+    },
+    {
+      "activity_id": "i227600310",
+      "date": "2026-12-25",
+      "type": "Run",
+      "name": "Christmas Day in Bucharest",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3388,
+          "avg_power": 345,
+          "max_power": 480,
+          "avg_hr": 125,
+          "max_hr": 141,
+          "avg_cadence": 89.89687,
+          "zone": 1,
+          "training_load": 54.877514,
+          "decoupling": 4.010522
         }
       ]
     }
