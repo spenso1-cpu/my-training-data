@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:38:04.841976",
+  "generated_at": "2026-12-27T14:47:37.623172",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -822,6 +822,86 @@
           "zone": 1,
           "training_load": 54.877514,
           "decoupling": 4.010522
+        }
+      ]
+    },
+    {
+      "activity_id": "i228345826",
+      "date": "2026-12-27",
+      "type": "VirtualRun",
+      "name": "Treadmill Running",
+      "interval_summary": [
+        "1x 15m40s 5:02",
+        "1x 5m50s 3:41",
+        "1x 4m16s 11:42",
+        "1x 84s 3:52",
+        "1x 28m23s 4:10"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "940s@333w84rpm",
+          "duration_secs": 940,
+          "avg_power": 333,
+          "max_power": 431,
+          "avg_hr": 125,
+          "max_hr": 150,
+          "avg_cadence": 83.5708,
+          "zone": 1,
+          "training_load": 16.742296,
+          "decoupling": 10.885395
+        },
+        {
+          "type": "WORK",
+          "label": "350s@431w88rpm",
+          "duration_secs": 350,
+          "avg_power": 431,
+          "max_power": 471,
+          "avg_hr": 163,
+          "max_hr": 172,
+          "avg_cadence": 87.994286,
+          "zone": 4,
+          "training_load": 10.048997,
+          "decoupling": 9.8503685
+        },
+        {
+          "type": "WORK",
+          "label": "256s@121w58rpm",
+          "duration_secs": 256,
+          "avg_power": 121,
+          "max_power": 438,
+          "avg_hr": 107,
+          "max_hr": 172,
+          "avg_cadence": 57.578125,
+          "zone": 1,
+          "training_load": 0.9509645,
+          "decoupling": -29.316319
+        },
+        {
+          "type": "WORK",
+          "label": "84s@418w87rpm",
+          "duration_secs": 84,
+          "avg_power": 418,
+          "max_power": 476,
+          "avg_hr": 137,
+          "max_hr": 158,
+          "avg_cadence": 86.60714,
+          "zone": 3,
+          "training_load": 2.0847752,
+          "decoupling": 14.316025
+        },
+        {
+          "type": "WORK",
+          "label": "1703s@387w85rpm",
+          "duration_secs": 1703,
+          "avg_power": 387,
+          "max_power": 444,
+          "avg_hr": 159,
+          "max_hr": 168,
+          "avg_cadence": 85.09219,
+          "zone": 2,
+          "training_load": 42.053673,
+          "decoupling": 5.640469
         }
       ]
     }
