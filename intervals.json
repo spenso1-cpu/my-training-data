@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:39:28.154448",
+  "generated_at": "2026-12-28T21:08:34.395447",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -881,6 +881,54 @@
           "zone": 2,
           "training_load": 42.053673,
           "decoupling": 5.640469
+        }
+      ]
+    },
+    {
+      "activity_id": "i228819208",
+      "date": "2026-12-28",
+      "type": "Run",
+      "name": "Cotswold Running",
+      "interval_summary": [
+        "1x 14m44s 4:30"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3291,
+          "avg_power": 366,
+          "max_power": 470,
+          "avg_hr": 129,
+          "max_hr": 157,
+          "avg_cadence": 88.9218,
+          "zone": 1,
+          "training_load": 62.853065,
+          "decoupling": 5.8489575
+        },
+        {
+          "type": "WORK",
+          "label": "884s@386w89rpm",
+          "duration_secs": 884,
+          "avg_power": 386,
+          "max_power": 425,
+          "avg_hr": 139,
+          "max_hr": 145,
+          "avg_cadence": 89.23529,
+          "zone": 2,
+          "training_load": 20.84842,
+          "decoupling": 2.0356405
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 219,
+          "avg_power": 385,
+          "max_power": 461,
+          "avg_hr": 136,
+          "max_hr": 140,
+          "avg_cadence": 88.67453,
+          "zone": 1,
+          "training_load": 4.897025,
+          "decoupling": -8.040306
         }
       ]
     }
