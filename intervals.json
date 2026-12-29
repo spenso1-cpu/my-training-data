@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-28T21:08:34.395447",
+  "generated_at": "2026-12-29T03:40:18.385951",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i222665307",
-      "date": "2026-12-14",
-      "type": "Run",
-      "name": "Annecy Running",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3516,
-          "avg_power": 369,
-          "max_power": 455,
-          "avg_hr": 128,
-          "max_hr": 140,
-          "avg_cadence": 89.53392,
-          "zone": 1,
-          "training_load": 72.600334,
-          "decoupling": 7.3864856
-        }
-      ]
-    },
     {
       "activity_id": "i223141933",
       "date": "2026-12-15",
