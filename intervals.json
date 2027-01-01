@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:59:16.482768",
+  "generated_at": "2027-01-01T10:46:26.677545",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -679,6 +679,245 @@
           "zone": 2,
           "training_load": 18.69032,
           "decoupling": -3.0866044
+        }
+      ]
+    },
+    {
+      "activity_id": "i230725679",
+      "date": "2027-01-01",
+      "type": "VirtualRide",
+      "name": "Zwift - Race: Stage 4 - Zwift Crit Club - Seafoam Circuit (C)",
+      "interval_summary": [
+        "1x 4m40s 198w",
+        "2x 56s 308w",
+        "1x 70s 268w",
+        "1x 88s 277w",
+        "1x 53s 353w",
+        "1x 31s 396w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 81,
+          "avg_power": 239,
+          "max_power": 328,
+          "avg_hr": 147,
+          "max_hr": 151,
+          "avg_cadence": 94.14815,
+          "zone": 4,
+          "training_load": 1.5698617,
+          "decoupling": 5.0656567
+        },
+        {
+          "type": "WORK",
+          "label": "280s@198w94rpm",
+          "duration_secs": 280,
+          "avg_power": 198,
+          "max_power": 293,
+          "avg_hr": 146,
+          "max_hr": 152,
+          "avg_cadence": 93.817856,
+          "zone": 3,
+          "training_load": 4.832449,
+          "decoupling": -5.998159
+        },
+        {
+          "type": "WORK",
+          "label": "56s@308w97rpm",
+          "duration_secs": 58,
+          "avg_power": 307,
+          "max_power": 366,
+          "avg_hr": 159,
+          "max_hr": 165,
+          "avg_cadence": 95.965515,
+          "zone": 6,
+          "training_load": 2.0981238,
+          "decoupling": 3.9673634
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 90,
+          "avg_power": 182,
+          "max_power": 262,
+          "avg_hr": 153,
+          "max_hr": 165,
+          "avg_cadence": 94.86667,
+          "zone": 2,
+          "training_load": 1.7116878,
+          "decoupling": -17.866777
+        },
+        {
+          "type": "WORK",
+          "label": "70s@268w98rpm",
+          "duration_secs": 70,
+          "avg_power": 268,
+          "max_power": 397,
+          "avg_hr": 156,
+          "max_hr": 161,
+          "avg_cadence": 97.957146,
+          "zone": 5,
+          "training_load": 1.9444444,
+          "decoupling": 1.2898833
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 129,
+          "avg_power": 204,
+          "max_power": 282,
+          "avg_hr": 155,
+          "max_hr": 162,
+          "avg_cadence": 94.48837,
+          "zone": 3,
+          "training_load": 2.5473216,
+          "decoupling": -5.326815
+        },
+        {
+          "type": "WORK",
+          "label": "88s@277w94rpm",
+          "duration_secs": 88,
+          "avg_power": 277,
+          "max_power": 384,
+          "avg_hr": 163,
+          "max_hr": 166,
+          "avg_cadence": 94.454544,
+          "zone": 5,
+          "training_load": 2.8429236,
+          "decoupling": 11.914366
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 576,
+          "avg_power": 216,
+          "max_power": 412,
+          "avg_hr": 158,
+          "max_hr": 175,
+          "avg_cadence": 93.27604,
+          "zone": 3,
+          "training_load": 13.473218,
+          "decoupling": -1.1078738
+        },
+        {
+          "type": "WORK",
+          "label": "56s@308w97rpm",
+          "duration_secs": 54,
+          "avg_power": 308,
+          "max_power": 389,
+          "avg_hr": 164,
+          "max_hr": 173,
+          "avg_cadence": 97.77778,
+          "zone": 6,
+          "training_load": 1.8868743,
+          "decoupling": -5.500046
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 609,
+          "avg_power": 198,
+          "max_power": 421,
+          "avg_hr": 160,
+          "max_hr": 177,
+          "avg_cadence": 92.92118,
+          "zone": 3,
+          "training_load": 12.250503,
+          "decoupling": 4.4199123
+        },
+        {
+          "type": "WORK",
+          "label": "53s@353w98rpm",
+          "duration_secs": 53,
+          "avg_power": 353,
+          "max_power": 435,
+          "avg_hr": 176,
+          "max_hr": 182,
+          "avg_cadence": 97.81132,
+          "zone": 6,
+          "training_load": 2.3767474,
+          "decoupling": 0.73138297
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4,
+          "avg_power": 352,
+          "max_power": 362,
+          "avg_hr": 182,
+          "max_hr": 182,
+          "avg_cadence": 99.5,
+          "zone": 6,
+          "training_load": 0.2202247,
+          "decoupling": -4.7965117
+        },
+        {
+          "type": "WORK",
+          "label": "31s@396w97rpm",
+          "duration_secs": 31,
+          "avg_power": 396,
+          "max_power": 478,
+          "avg_hr": 182,
+          "max_hr": 185,
+          "avg_cadence": 96.645164,
+          "zone": 7,
+          "training_load": 1.8622645,
+          "decoupling": -9.939487
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 85,
+          "avg_power": 62,
+          "max_power": 417,
+          "avg_hr": 158,
+          "max_hr": 185,
+          "avg_cadence": 58.77647,
+          "zone": 1,
+          "training_load": 1.9648443,
+          "decoupling": -16.759914
+        }
+      ]
+    },
+    {
+      "activity_id": "i230703526",
+      "date": "2027-01-01",
+      "type": "VirtualRide",
+      "name": "Zwift - Watopia's Waistband in Watopia",
+      "interval_summary": [
+        "1x 57s 272w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1153,
+          "avg_power": 153,
+          "max_power": 243,
+          "avg_hr": 117,
+          "max_hr": 133,
+          "avg_cadence": 87.69818,
+          "zone": 2,
+          "training_load": 11.833408,
+          "decoupling": -1.6601591
+        },
+        {
+          "type": "WORK",
+          "label": "57s@272w95rpm",
+          "duration_secs": 57,
+          "avg_power": 272,
+          "max_power": 330,
+          "avg_hr": 138,
+          "max_hr": 151,
+          "avg_cadence": 95.47369,
+          "zone": 5,
+          "training_load": 1.6082673,
+          "decoupling": 9.999342
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 402,
+          "avg_power": 184,
+          "max_power": 319,
+          "avg_hr": 134,
+          "max_hr": 151,
+          "avg_cadence": 92.64677,
+          "zone": 2,
+          "training_load": 6.5299883,
+          "decoupling": -16.158487
         }
       ]
     }
